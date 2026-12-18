@@ -29,6 +29,14 @@
 
 - title: Research Talks
   talks:
+  
+  - title: 'Discrete diffusion models and measure transport on ordinal structures'
+  links:
+  - label: Slides
+    url: https://drive.google.com/file/d/1yOBQyMl6VpaGtuhZpLWFQTzyvLCvnIyR/view?usp=drive_link
+  - label: Video
+    url: https://www.youtube.com/watch?v=TUF3AZkx0Vg
+
   - title: 'Binomial Flows: Denoising and flow matching for discrete ordinal data'
     links:
     - label: Slides
