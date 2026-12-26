@@ -92,7 +92,11 @@ a:focus-visible,
   background-repeat: repeat-x;
 }
 
-.nav-link.has-wave::after {
+.nav-link .has-wave {
+  display: block;
+}
+
+.nav-link .has-wave::after {
   height: 24px;
   background-size: contain;
   margin-top: 3px;
@@ -250,6 +254,19 @@ a:focus-visible,
   .nav-link {
     display: block;
     margin: 0.5rem 0;
+  }
+
+  /* Size the wave to the label while keeping the full row tappable. */
+  .nav-link .has-wave {
+    width: fit-content;
+    margin-left: auto;
+  }
+
+  .nav-link .has-wave::after {
+    height: 0.6em;
+    margin-top: -0.15em;
+    background-repeat: no-repeat;
+    background-position: center;
   }
 }
 
