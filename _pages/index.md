@@ -18,7 +18,7 @@ class: home-page
 </div>
 
 <p>
-I work on generative modeling. Prior, I worked on optimal transport, high-dimensional probability, and convex geometry.
+I work on generative modeling and optimal transport. Prior, I worked on high-dimensional probability and convex geometry.
 </p>
 
 <p class="home-biography">
