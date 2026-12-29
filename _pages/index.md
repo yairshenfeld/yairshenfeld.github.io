@@ -18,9 +18,14 @@ class: home-page
 </div>
 
 <p>
-I work on generative modeling and optimal transport. Prior, I worked on high-dimensional probability and convex geometry.
+I work on generative modeling and optimal transport. Previously, I worked on high-dimensional probability and convex geometry.
 </p>
 
 <p class="home-biography">
-I am an Assistant Professor of Applied Mathematics and an Affiliated Faculty with the Data Science Institute at Brown University.  Previously, I was a C.L.E. Moore instructor and an NSF postdoctoral fellow in the Mathematics department at MIT. I completed my PhD at Princeton University under the supervision of <a href="https://web.math.princeton.edu/~rvan">Ramon van Handel</a>, and received my B.Sc. from MIT.
+I am an Assistant Professor of Applied Mathematics and an affiliated faculty member of the Data Science Institute at Brown University. Previously, I was a C.L.E. Moore Instructor and an NSF postdoctoral fellow in the Department of Mathematics at MIT. I completed my PhD in Operations Research and Financial Engineering at Princeton University under the supervision of <a href="https://web.math.princeton.edu/~rvan">Ramon van Handel</a> and received my B.Sc. in Mathematics from MIT.
+</p>
+
+<p class="student-note">
+<strong>Prospective students and postdocs:</strong> I am unable to respond to individual inquiries by email. Please apply directly to the Division of Applied Mathematics and mention my name if you are interested in working with me.<br>
+<strong>Brown students:</strong> Due to the volume of emails I receive, the best way to reach me is to attend my office hours. Fall 2026: On sabbatical. Spring 2027: TBD.
 </p>

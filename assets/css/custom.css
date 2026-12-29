@@ -119,6 +119,10 @@ a:focus-visible,
   margin-top: 2em;
 }
 
+.home-page .student-note {
+  font-size: 0.8125rem;
+}
+
 .home-page .page-content a {
   color: var(--link-color);
   text-decoration: none;
